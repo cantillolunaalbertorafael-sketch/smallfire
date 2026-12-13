@@ -1,0 +1,4 @@
+Small Shield Universal (Fabric 1.21.5, Java 21, solo cliente)
+No necesita Fabric API.
+Sube el CONTENIDO de esta carpeta a GitHub; crea .github/workflows/build.yml
+con el texto de WORKFLOW-build.yml.txt. Descarga el .jar (no el -sources).
